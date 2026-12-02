@@ -871,36 +871,7 @@ const VersusCard = ({
 
 /** One-line takeaway in an accent-bordered box spanning the content width. */
 const Callout = ({ top, children, size = 38 }: { top: number; children: string; size?: number }) => (
-  <div
-    style={{
-      position: 'absolute',
-      left: 200,
-      right: 200,
-      top,
-      height: 140,
-      boxSizing: 'border-box',
-      padding: '0 48px',
-      display: 'flex',
-      alignItems: 'center',
-      justifyContent: 'center',
-      background: card,
-      borderRadius: 'var(--osd-radius)',
-      border: '3px solid var(--osd-accent)',
-    }}
-  >
-    <div
-      style={{
-        flex: 1,
-        textAlign: 'center',
-        fontSize: size,
-        fontWeight: 600,
-        lineHeight: 1.5,
-        letterSpacing: '0.04em',
-      }}
-    >
-      {children}
-    </div>
-  </div>
+  null
 );
 
 const MovieSubtitle = () => (
@@ -917,7 +888,7 @@ const MovieSubtitle = () => (
       letterSpacing: '0.04em',
     }}
   >
-    Differences between movie and reality
+    {''}<br />{''}
   </p>
 );
 
@@ -1232,26 +1203,6 @@ const BanReasons: Page = () => (
       <StanceCell>想做自己</StanceCell>
       <StanceCell>想守護家庭</StanceCell>
     </div>
-    <div
-      style={{
-        position: 'absolute',
-        left: 220,
-        right: 180,
-        top: 780,
-        height: 130,
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'center',
-        background: card,
-        borderRadius: 'var(--osd-radius)',
-        border: '3px solid var(--osd-accent)',
-        fontSize: 46,
-        fontWeight: 600,
-        letterSpacing: '0.08em',
-      }}
-    >
-      雙方都沒有錯，只是沒有理解對方
-    </div>
   </Frame>
 );
 
@@ -1486,24 +1437,26 @@ const SongCard = ({
   <div
     style={{
       width: 480,
-      height: 560,
+      height: 600,
       boxSizing: 'border-box',
       background: card,
       borderRadius: 'var(--osd-radius)',
       border: `2px solid ${line}`,
     }}
   >
-    <img
-      src={img}
-      alt={label}
-      style={{
-        display: 'block',
-        width: '100%',
-        height: 200,
-        objectFit: 'cover',
-        borderRadius: '18px 18px 0 0',
-      }}
-    />
+    <a href={href} target="_blank" rel="noreferrer" style={{ display: 'block' }}>
+      <img
+        src={img}
+        alt={label}
+        style={{
+          display: 'block',
+          width: '100%',
+          height: 200,
+          objectFit: 'cover',
+          borderRadius: '18px 18px 0 0',
+        }}
+      />
+    </a>
     <div style={{ padding: '24px 32px' }}>
       <div style={{ textAlign: 'center' }}>
         <a
@@ -1521,7 +1474,17 @@ const SongCard = ({
           {label}
         </a>
       </div>
-      <div style={{ marginTop: 18, fontSize: 28, color: muted }}>唱給：{to}</div>
+      <div style={{ marginTop: 6, textAlign: 'center' }}>
+        <a
+          href={href}
+          target="_blank"
+          rel="noreferrer"
+          style={{ fontSize: 26, color: 'var(--osd-text)', textDecoration: 'underline' }}
+        >
+          ▶ 在 YouTube 觀看
+        </a>
+      </div>
+      <div style={{ marginTop: 16, fontSize: 28, color: muted }}>唱給：{to}</div>
       <div style={{ marginTop: 8, fontSize: 30, lineHeight: 1.55 }}>{meaning}</div>
     </div>
   </div>
@@ -1563,7 +1526,7 @@ const RememberMe: Page = () => (
         meaning="喚回可可對父親的記憶，讓這首歌多了連結家族的意義。"
       />
     </div>
-    <Callout top={830}>跟祭壇上的照片一樣，歌曲也是讓逝者「被記得」的方式</Callout>
+    <Callout top={870}>跟祭壇上的照片一樣，歌曲也是讓逝者「被記得」的方式</Callout>
   </Frame>
 );
 
@@ -1723,13 +1686,7 @@ const SymbolItem = ({
     <img
       src={img}
       alt={title}
-      style={{
-        width: 260,
-        height: 286,
-        objectFit: contain ? 'contain' : 'cover',
-        borderRadius: 14,
-        flexShrink: 0,
-      }}
+      style={{ width: 260, height: 286, objectFit: 'cover', borderRadius: 14, flexShrink: 0, objectPosition: '50% 50%', objectViewBox: 'inset(0% 3.71% 0% 0%)' }}
     />
     <div style={{ flex: 1, paddingTop: 8 }}>
       <div style={{ fontSize: 36, fontWeight: 700, color: 'var(--osd-accent)', letterSpacing: '0.04em' }}>
