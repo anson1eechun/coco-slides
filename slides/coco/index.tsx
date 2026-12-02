@@ -1750,9 +1750,7 @@ const SpaceSymbols: Page = () => (
     <SymbolItem img={marigold} title="萬壽菊花瓣橋" x={980} y={240}>
       現實中撒在路上、替亡靈指路的萬壽菊花瓣，在電影裡變成連接兩個世界的橋。
     </SymbolItem>
-    <SymbolItem img={landOfTheDead} title="層層堆疊的亡靈之城" x={200} y={600}>
-      城市從底層的金字塔往上疊到殖民時期和現代建築，像把墨西哥的歷史一層層疊起來；街景參考了瓜納華托。
-    </SymbolItem>
+    <SymbolItem img={landOfTheDead} title="層層堆疊的亡靈之城" x={200} y={600}>城市從底層的金字塔往上疊到殖民時期和現代建築，像把墨西哥的歷史一層層疊起來。</SymbolItem>
     <SymbolItem img={catrina} title="骷髏造型" x={980} y={600} contain>
       亡靈的骷髏造型參考了墨西哥版畫家 Posada 的骷髏藝術，也就是亡靈節到處可見的 Calavera。
     </SymbolItem>
