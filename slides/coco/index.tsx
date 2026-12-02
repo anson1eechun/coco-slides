@@ -1263,29 +1263,6 @@ const AttitudeShift: Page = () => (
       <li>現實中的衝突：選組、選科系，「這能當飯吃嗎？」</li>
       <li>溝通方法：孩子先了解擔心、用行動證明；家長先聽完、給予支持</li>
     </ul>
-    <div
-      style={{
-        position: 'absolute',
-        left: 220,
-        right: 180,
-        top: 770,
-        height: 140,
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'center',
-        gap: 24,
-        background: card,
-        borderRadius: 'var(--osd-radius)',
-        borderLeft: `10px solid ${pink}`,
-        fontSize: 44,
-        letterSpacing: '0.04em',
-      }}
-    >
-      <div style={{ flex: 1, textAlign: 'center' }}>
-        <span style={{ color: muted }}>結論：</span>
-        <span style={{ color: pink, fontWeight: 600 }}>傳統要留下的不只是規則，還有規則背後的愛</span>
-      </div>
-    </div>
   </Frame>
 );
 
