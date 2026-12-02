@@ -1414,26 +1414,24 @@ const SongCard = ({
   <div
     style={{
       width: 480,
-      height: 600,
+      height: 560,
       boxSizing: 'border-box',
       background: card,
       borderRadius: 'var(--osd-radius)',
       border: `2px solid ${line}`,
     }}
   >
-    <a href={href} target="_blank" rel="noreferrer" style={{ display: 'block' }}>
-      <img
-        src={img}
-        alt={label}
-        style={{
-          display: 'block',
-          width: '100%',
-          height: 200,
-          objectFit: 'cover',
-          borderRadius: '18px 18px 0 0',
-        }}
-      />
-    </a>
+    <img
+      src={img}
+      alt={label}
+      style={{
+        display: 'block',
+        width: '100%',
+        height: 200,
+        objectFit: 'cover',
+        borderRadius: '18px 18px 0 0',
+      }}
+    />
     <div style={{ padding: '24px 32px' }}>
       <div style={{ textAlign: 'center' }}>
         <a
@@ -1451,17 +1449,7 @@ const SongCard = ({
           {label}
         </a>
       </div>
-      <div style={{ marginTop: 6, textAlign: 'center' }}>
-        <a
-          href={href}
-          target="_blank"
-          rel="noreferrer"
-          style={{ fontSize: 26, color: 'var(--osd-text)', textDecoration: 'underline' }}
-        >
-          ▶ 在 YouTube 觀看
-        </a>
-      </div>
-      <div style={{ marginTop: 16, fontSize: 28, color: muted }}>唱給：{to}</div>
+      <div style={{ marginTop: 18, fontSize: 28, color: muted }}>唱給：{to}</div>
       <div style={{ marginTop: 8, fontSize: 30, lineHeight: 1.55 }}>{meaning}</div>
     </div>
   </div>
