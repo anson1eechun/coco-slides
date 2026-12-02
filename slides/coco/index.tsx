@@ -1583,7 +1583,7 @@ const ColorDesign: Page = () => (
       <PaletteCard
         img={stillReunion}
         title="陽間"
-        source="色票取自：米高與可可合唱"
+        source={'\n'}
         swatches={
           <>
             <Swatch color="#733B1A" />
@@ -1597,7 +1597,7 @@ const ColorDesign: Page = () => (
       <PaletteCard
         img={stillStage}
         title="亡靈世界"
-        source="色票取自：歌神的舞台"
+        source={'\n'}
         swatches={
           <>
             <Swatch color="#40316B" />
@@ -1611,7 +1611,7 @@ const ColorDesign: Page = () => (
       <PaletteCard
         img={marigold}
         title="萬壽菊"
-        source="色票取自：亡靈節的萬壽菊"
+        source={'\n'}
         swatches={
           <>
             <Swatch color="#AC2F1B" />
